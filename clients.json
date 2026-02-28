@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Legend Academy",
+    "image": "https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&q=80&w=800",
+    "url": "https://example.com/legend-academy",
+    "review": "Choppers built an incredible sports academy website for us! Highly recommend their services."
+  },
+  {
+    "name": "Junnar Tech Solutions",
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=800",
+    "url": "https://example.com/junnar-tech",
+    "review": "Our Google Business profile setup brought in so many local clients. Fast and affordable!"
+  },
+  {
+    "name": "Pune Auto Works",
+    "image": "https://images.unsplash.com/photo-1613214149922-f1809c99b414?auto=format&fit=crop&q=80&w=800",
+    "url": "https://example.com/pune-auto",
+    "review": "The mobile responsiveness of our new site is flawless. Great team to work with."
+  }
+]

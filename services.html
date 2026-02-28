@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Web Development & Local SEO | Choppers Web Solutions</title>
+    <meta name="description" content="Discover our premium services: Mobile-first web development, Google Business Profile optimization, and Local SEO strategies to grow your business in Junnar.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: { 
+                extend: { 
+                    colors: { black: '#0a0a0a', golden: '#d4af37', cream: '#fdfbf7' } 
+                } 
+            }
+        }
+    </script>
+    <style>
+        .service-card { transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        .service-card:hover { 
+            transform: translateY(-8px);
+            box-shadow: 0 10px 30px -10px rgba(212, 175, 55, 0.3);
+        }
+        .nav-link::after { content: ''; display: block; width: 0; height: 1px; background: #d4af37; transition: width .3s; }
+        .nav-link:hover::after { width: 100%; }
+    </style>
+</head>
+<body class="bg-black text-cream font-sans min-h-screen flex flex-col selection:bg-golden selection:text-black antialiased">
+
+    <header class="border-b border-golden/20 sticky top-0 bg-black/90 backdrop-blur-md z-40">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex flex-col md:flex-row justify-between items-center gap-6" aria-label="Main Navigation">
+            <a href="index.html" class="text-2xl font-bold text-golden tracking-tighter">
+                CHOPPERS<span class="text-cream/50 text-xs ml-1 tracking-widest uppercase font-light">Web Solutions</span>
+            </a>
+            <ul class="flex flex-wrap justify-center gap-6 md:gap-8 text-[11px] font-bold uppercase tracking-[0.2em]">
+                <li><a href="index.html" class="hover:text-golden transition nav-link">Home</a></li>
+                <li><a href="about.html" class="hover:text-golden transition nav-link">About Us</a></li>
+                <li><a href="services.html" class="text-golden nav-link">Services</a></li>
+                <li><a href="pricing.html" class="hover:text-golden transition nav-link">Pricing</a></li>
+                <li><a href="clients.html" class="hover:text-golden transition nav-link">Clients</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="flex-grow max-w-6xl mx-auto px-6 py-16 md:py-24">
+        <header class="text-center mb-20">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight">Our <span class="text-golden">Expertise</span></h1>
+            <p class="text-base md:text-lg text-cream/60 max-w-2xl mx-auto leading-relaxed">
+                Strategic digital solutions tailored to elevate your brand's visibility and drive meaningful customer engagement.
+            </p>
+        </header>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-10">
+            <section class="service-card bg-cream/5 p-8 border-t-2 border-golden/50 rounded-sm flex flex-col">
+                <div class="text-golden mb-6 text-4xl">01</div>
+                <h2 class="text-2xl font-bold mb-4 tracking-tight">Responsive Web Development</h2>
+                <ul class="text-cream/70 space-y-3 text-sm flex-grow mb-6">
+                    <li class="flex items-start gap-2"><span>•</span> Custom UI/UX Design</li>
+                    <li class="flex items-start gap-2"><span>•</span> Mobile-First Architecture</li>
+                    <li class="flex items-start gap-2"><span>•</span> Fast Loading Speeds</li>
+                </ul>
+                <p class="text-xs text-cream/40 italic">We build websites that look stunning on any device, ensuring high conversion rates.</p>
+            </section>
+            
+            <section class="service-card bg-cream/5 p-8 border-t-2 border-golden/50 rounded-sm flex flex-col">
+                <div class="text-golden mb-6 text-4xl">02</div>
+                <h2 class="text-2xl font-bold mb-4 tracking-tight">Google Business Optimization</h2>
+                <ul class="text-cream/70 space-y-3 text-sm flex-grow mb-6">
+                    <li class="flex items-start gap-2"><span>•</span> Profile Setup & Verification</li>
+                    <li class="flex items-start gap-2"><span>•</span> Local Keyword Integration</li>
+                    <li class="flex items-start gap-2"><span>•</span> High-Quality Image Management</li>
+                </ul>
+                <p class="text-xs text-cream/40 italic">Dominate local search results and attract customers directly via Google Maps.</p>
+            </section>
+
+            <section class="service-card bg-cream/5 p-8 border-t-2 border-golden/50 rounded-sm flex flex-col">
+                <div class="text-golden mb-6 text-4xl">03</div>
+                <h2 class="text-2xl font-bold mb-4 tracking-tight">Local SEO & Visibility</h2>
+                <ul class="text-cream/70 space-y-3 text-sm flex-grow mb-6">
+                    <li class="flex items-start gap-2"><span>•</span> On-Page SEO Optimization</li>
+                    <li class="flex items-start gap-2"><span>•</span> Citation Building</li>
+                    <li class="flex items-start gap-2"><span>•</span> Competitor Analysis</li>
+                </ul>
+                <p class="text-xs text-cream/40 italic">Ensure your business stays ahead of the competition and remains easily discoverable.</p>
+            </section>
+        </div>
+
+        <aside class="mt-24 text-center bg-golden/5 border border-golden/20 rounded-lg p-10">
+            <h3 class="text-2xl font-bold mb-4">Ready to transform your business?</h3>
+            <p class="mb-8 text-cream/70">Contact us today for a free consultation and strategy audit.</p>
+            <a href="https://wa.me/918421204009" class="bg-golden text-black px-10 py-4 rounded-sm font-bold uppercase tracking-widest text-xs hover:bg-cream transition-colors">Start Your Project</a>
+        </aside>
+    </main>
+
+    <footer class="border-t border-golden/10 bg-[#050505] py-10 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6 text-center md:text-left">
+            <div>
+                <p class="text-xs uppercase tracking-widest text-cream/40">&copy; 2026 Choppers Web Solutions</p>
+            </div>
+            <p class="text-[10px] text-cream/20">Official: choppers.vercel.app</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/918421204009" target="_blank" rel="noopener" aria-label="Consult with us on WhatsApp" class="fixed bottom-6 right-6 bg-golden text-black p-4 rounded-full shadow-2xl hover:scale-110 transition-all z-50">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.111-.352-.148-.974-.397-1.936-1.261-1.242-1.115-1.954-2.527-2.001-2.607-.046-.08-.475-.631-.475-1.203 0-.573.298-.857.404-.973.106-.116.23-.144.306-.144s.151-.004.218-.004c.067-.001.16-.028.25.191.09.219.306.745.334.803.028.057.046.124.014.195-.032.07-.048.114-.096.173-.046.059-.096.126-.139.176-.046.05-.094.103-.04.197.054.095.241.399.516.645.355.318.653.415.748.461.094.046.151.037.208-.028.057-.065.245-.286.311-.385.066-.099.131-.083.218-.051.087.032.551.259.645.306.094.046.156.07.179.11.023.04.023.226-.121.631z"/></svg>
+    </a>
+</body>
+</html>

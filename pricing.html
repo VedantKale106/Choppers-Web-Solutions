@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Plans | Affordable Web Design | Choppers Web Solutions</title>
+    <meta name="description" content="Transparent pricing for professional web development. Choose from our Silver, Gold, or Platinum plans to find the perfect digital solution for your business.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: { 
+                extend: { 
+                    colors: { black: '#0a0a0a', golden: '#d4af37', cream: '#fdfbf7' } 
+                } 
+            }
+        }
+    </script>
+    <style>
+        .pricing-card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        @media (min-width: 768px) {
+            .popular-scale { transform: scale(1.05); }
+            .popular-scale:hover { transform: scale(1.08); }
+        }
+        .nav-link::after { content: ''; display: block; width: 0; height: 1px; background: #d4af37; transition: width .3s; }
+        .nav-link:hover::after { width: 100%; }
+    </style>
+</head>
+<body class="bg-black text-cream font-sans min-h-screen flex flex-col selection:bg-golden selection:text-black antialiased">
+
+    <header class="border-b border-golden/20 sticky top-0 bg-black/90 backdrop-blur-md z-40">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex flex-col md:flex-row justify-between items-center gap-6" aria-label="Main Navigation">
+            <a href="index.html" class="text-2xl font-bold text-golden tracking-tighter">
+                CHOPPERS<span class="text-cream/50 text-xs ml-1 tracking-widest uppercase font-light">Web Solutions</span>
+            </a>
+            <ul class="flex flex-wrap justify-center gap-6 md:gap-8 text-[11px] font-bold uppercase tracking-[0.2em]">
+                <li><a href="index.html" class="hover:text-golden transition nav-link">Home</a></li>
+                <li><a href="about.html" class="hover:text-golden transition nav-link">About Us</a></li>
+                <li><a href="services.html" class="hover:text-golden transition nav-link">Services</a></li>
+                <li><a href="pricing.html" class="text-golden nav-link">Pricing</a></li>
+                <li><a href="clients.html" class="hover:text-golden transition nav-link">Clients</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="flex-grow max-w-6xl mx-auto px-6 py-16 md:py-24">
+        <header class="text-center mb-16">
+            <h1 class="text-4xl md:text-5xl font-extrabold mb-4 tracking-tight">Transparent <span class="text-golden">Investment</span></h1>
+            <p class="text-cream/50 text-sm md:text-base max-w-xl mx-auto">High-quality web solutions designed to fit your business scale and budget.</p>
+        </header>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+            <article class="pricing-card bg-cream/5 border border-golden/20 rounded-sm p-8 flex flex-col hover:border-golden/50">
+                <h3 class="text-xl font-bold mb-1">Silver Plan</h3>
+                <p class="text-[10px] text-golden uppercase tracking-widest mb-4 font-bold">Entry Level</p>
+                <div class="text-4xl font-bold mb-6 italic">₹500</div>
+                <p class="text-sm text-cream/70 mb-8 leading-relaxed">Essential for a clean, professional single-page presence to get your business online fast.</p>
+                <ul class="space-y-4 text-sm text-cream/80 mb-10 flex-grow">
+                    <li class="flex items-center gap-3"><span class="text-golden">✓</span> Single Landing Page</li>
+                    <li class="flex items-center gap-3"><span class="text-golden">✓</span> About & Services Sections</li>
+                    <li class="flex items-center gap-3"><span class="text-golden">✓</span> WhatsApp Integration</li>
+                    <li class="flex items-center gap-3"><span class="text-golden">✓</span> Live Vercel Deployment</li>
+                </ul>
+                <a href="https://wa.me/918421204009?text=Hello%21%20I%27m%20interested%20in%20the%20Silver%20Plan%20(₹500).%20Please%20let%20me%20know%20how%20to%20get%20started." 
+                   target="_blank" 
+                   class="block text-center border border-golden text-golden py-4 rounded-sm hover:bg-golden hover:text-black transition-all uppercase font-bold text-[11px] tracking-widest">
+                   Select Silver
+                </a>
+            </article>
+
+            <article class="pricing-card popular-scale bg-golden text-black rounded-sm p-8 flex flex-col shadow-2xl relative z-10">
+                <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-cream text-black text-[10px] uppercase font-black px-4 py-1 rounded-full tracking-tighter shadow-lg">Most Popular</div>
+                <h3 class="text-xl font-bold mb-1">Gold Plan</h3>
+                <p class="text-[10px] text-black/60 uppercase tracking-widest mb-4 font-bold">Business Growth</p>
+                <div class="text-4xl font-black mb-6 italic">₹1,500</div>
+                <p class="text-sm mb-8 leading-relaxed font-medium">The standard for small businesses needing multiple sections and custom visual galleries.</p>
+                <ul class="space-y-4 text-sm mb-10 flex-grow font-semibold">
+                    <li class="flex items-center gap-3"><span>✓</span> Multi-Section Responsive UI</li>
+                    <li class="flex items-center gap-3"><span>✓</span> Professional Image Gallery</li>
+                    <li class="flex items-center gap-3"><span>✓</span> Custom Design Tweaks</li>
+                    <li class="flex items-center gap-3"><span>✓</span> Fast Contact Form</li>
+                    <li class="flex items-center gap-3"><span>✓</span> Premium Hosting Setup</li>
+                </ul>
+                <a href="https://wa.me/918421204009?text=Hi%20Choppers%21%20I%20would%20like%20to%20go%20with%20the%20Gold%20Plan%20(₹1,500).%20Could%20we%20discuss%20the%20details?" 
+                   target="_blank" 
+                   class="block text-center bg-black text-golden py-4 rounded-sm hover:bg-black/90 transition-all uppercase font-bold text-[11px] tracking-widest shadow-xl">
+                   Select Gold
+                </a>
+            </article>
+
+            <article class="pricing-card bg-cream/5 border border-golden/20 rounded-sm p-8 flex flex-col hover:border-golden/50">
+                <h3 class="text-xl font-bold mb-1">Platinum Plan</h3>
+                <p class="text-[10px] text-golden uppercase tracking-widest mb-4 font-bold">Premium Solution</p>
+                <div class="text-4xl font-bold mb-6 italic">₹3,000</div>
+                <p class="text-sm text-cream/70 mb-8 leading-relaxed">Full-scale 3-5 page custom website built for established brands with SEO focus.</p>
+                <ul class="space-y-4 text-sm text-cream/80 mb-10 flex-grow">
+                    <li class="flex items-center gap-3"><span class="text-golden">✓</span> 3-5 Page Full Website</li>
+                    <li class="flex items-center gap-3"><span class="text-golden">✓</span> Google Maps Integration</li>
+                    <li class="flex items-center gap-3"><span class="text-golden">✓</span> Essential Local SEO</li>
+                    <li class="flex items-center gap-3"><span class="text-golden">✓</span> Performance Optimization</li>
+                    <li class="flex items-center gap-3"><span class="text-golden">✓</span> 30 Days Priority Support</li>
+                </ul>
+                <a href="https://wa.me/918421204009?text=Hello%21%20I%27m%20interested%20in%20the%20Premium%20Platinum%20Plan%20(₹3,000).%20I%27d%20like%20to%20discuss%20the%20SEO%20and%20page%20structure." 
+                   target="_blank" 
+                   class="block text-center border border-golden text-golden py-4 rounded-sm hover:bg-golden hover:text-black transition-all uppercase font-bold text-[11px] tracking-widest">
+                   Select Platinum
+                </a>
+            </article>
+        </div>
+        
+        <footer class="mt-20 text-center">
+            <div class="inline-block p-6 border border-golden/10 bg-cream/[0.02] rounded-lg max-w-2xl">
+                <p class="text-xs text-cream/40 leading-relaxed">
+                    <strong class="text-golden/60 uppercase tracking-tighter mr-2">Please Note:</strong> 
+                    Prices listed cover development. External costs such as custom domain registration and premium hosting fees are managed separately based on your provider choice.
+                </p>
+            </div>
+        </footer>
+    </main>
+
+    <footer class="border-t border-golden/10 bg-[#050505] py-10 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <p class="text-xs uppercase tracking-widest text-cream/40">&copy; 2026 Choppers Web Solutions</p>
+            <p class="text-[10px] text-cream/20">Site by Choppers</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/918421204009?text=Hello%20Choppers%20Web%20Solutions%21%20I%20have%20a%20question%20about%20your%20services." 
+       target="_blank" 
+       rel="noopener" 
+       aria-label="Contact via WhatsApp" 
+       class="fixed bottom-6 right-6 bg-golden text-black p-4 rounded-full shadow-2xl hover:scale-110 active:scale-95 transition-all z-50">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.111-.352-.148-.974-.397-1.936-1.261-1.242-1.115-1.954-2.527-2.001-2.607-.046-.08-.475-.631-.475-1.203 0-.573.298-.857.404-.973.106-.116.23-.144.306-.144s.151-.004.218-.004c.067-.001.16-.028.25.191.09.219.306.745.334.803.028.057.046.124.014.195-.032.07-.048.114-.096.173-.046.059-.096.126-.139.176-.046.05-.094.103-.04.197.054.095.241.399.516.645.355.318.653.415.748.461.094.046.151.037.208-.028.057-.065.245-.286.311-.385.066-.099.131-.083.218-.051.087.032.551.259.645.306.094.046.156.07.179.11.023.04.023.226-.121.631z"/></svg>
+    </a>
+</body>
+</html>

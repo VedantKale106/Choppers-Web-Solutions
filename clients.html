@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio & Client Success | Choppers Web Solutions</title>
+    <meta name="description" content="Explore our portfolio of successful projects. See how Choppers Web Solutions helps businesses thrive with professional web design and local SEO.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: { 
+                extend: { 
+                    colors: { black: '#0a0a0a', golden: '#d4af37', cream: '#fdfbf7' } 
+                } 
+            }
+        }
+    </script>
+    <style>
+        .nav-link::after { content: ''; display: block; width: 0; height: 1px; background: #d4af37; transition: width .3s; }
+        .nav-link:hover::after { width: 100%; }
+        
+        /* Shimmer Effect for Loading State */
+        .skeleton {
+            background: linear-gradient(90deg, #1a1a1a 25%, #2a2a2a 50%, #1a1a1a 75%);
+            background-size: 200% 100%;
+            animation: shimmer 1.5s infinite;
+        }
+        @keyframes shimmer {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+    </style>
+</head>
+<body class="bg-black text-cream font-sans min-h-screen flex flex-col selection:bg-golden selection:text-black antialiased">
+
+    <header class="border-b border-golden/20 sticky top-0 bg-black/90 backdrop-blur-md z-40">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex flex-col md:flex-row justify-between items-center gap-6" aria-label="Main Navigation">
+            <a href="index.html" class="text-2xl font-bold text-golden tracking-tighter">
+                CHOPPERS<span class="text-cream/50 text-xs ml-1 tracking-widest uppercase font-light">Web Solutions</span>
+            </a>
+            <ul class="flex flex-wrap justify-center gap-6 md:gap-8 text-[11px] font-bold uppercase tracking-[0.2em]">
+                <li><a href="index.html" class="hover:text-golden transition nav-link">Home</a></li>
+                <li><a href="about.html" class="hover:text-golden transition nav-link">About Us</a></li>
+                <li><a href="services.html" class="hover:text-golden transition nav-link">Services</a></li>
+                <li><a href="pricing.html" class="hover:text-golden transition nav-link">Pricing</a></li>
+                <li><a href="clients.html" class="text-golden nav-link">Clients</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="flex-grow max-w-6xl mx-auto px-6 py-16 w-full">
+        <header class="text-center mb-16">
+            <h1 class="text-4xl md:text-5xl font-extrabold mb-4 tracking-tight">Our <span class="text-golden">Portfolio</span></h1>
+            <p class="text-cream/60 text-sm md:text-base max-w-xl mx-auto italic">Proven digital transformations for local and growing businesses.</p>
+        </header>
+
+        <div id="clients-container" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+            <div class="skeleton-loader h-80 bg-cream/5 rounded-sm skeleton"></div>
+            <div class="skeleton-loader h-80 bg-cream/5 rounded-sm skeleton"></div>
+            <div class="skeleton-loader h-80 bg-cream/5 rounded-sm skeleton"></div>
+        </div>
+
+        <section class="sr-only">
+            <h2>Web Design Projects in Junnar</h2>
+            <p>Choppers Web Solutions provides web development for sports academies, local shops, and professional services.</p>
+        </section>
+    </main>
+
+    <footer class="border-t border-golden/10 bg-[#050505] py-10 px-6 mt-12">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <p class="text-xs uppercase tracking-widest text-cream/40">&copy; 2026 Choppers Web Solutions</p>
+            <p class="text-[10px] text-cream/20">Quality over Quantity.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/918421204009" target="_blank" rel="noopener" aria-label="Discuss your project" class="fixed bottom-6 right-6 bg-golden text-black p-4 rounded-full shadow-2xl hover:scale-110 transition-all z-50">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.111-.352-.148-.974-.397-1.936-1.261-1.242-1.115-1.954-2.527-2.001-2.607-.046-.08-.475-.631-.475-1.203 0-.573.298-.857.404-.973.106-.116.23-.144.306-.144s.151-.004.218-.004c.067-.001.16-.028.25.191.09.219.306.745.334.803.028.057.046.124.014.195-.032.07-.048.114-.096.173-.046.059-.096.126-.139.176-.046.05-.094.103-.04.197.054.095.241.399.516.645.355.318.653.415.748.461.094.046.151.037.208-.028.057-.065.245-.286.311-.385.066-.099.131-.083.218-.051.087.032.551.259.645.306.094.046.156.07.179.11.023.04.023.226-.121.631z"/></svg>
+    </a>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const container = document.getElementById('clients-container');
+
+            fetch('clients.json')
+                .then(response => {
+                    if (!response.ok) throw new Error('CORS or Network issue');
+                    return response.json();
+                })
+                .then(data => {
+                    container.innerHTML = ''; // Clear skeletons
+                    
+                    data.forEach(client => {
+                        const card = document.createElement('article');
+                        card.className = 'group bg-cream/5 border border-golden/10 rounded-sm overflow-hidden hover:border-golden/50 transition-all duration-500 shadow-xl flex flex-col';
+                        
+                        card.innerHTML = `
+                            <a href="${client.url}" target="_blank" rel="noopener" class="block overflow-hidden relative aspect-video bg-black">
+                                <img src="${client.image}" 
+                                     alt="${client.name} Project" 
+                                     loading="lazy"
+                                     class="w-full h-full object-cover group-hover:scale-110 transition duration-700 opacity-80 group-hover:opacity-100">
+                                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-[2px]">
+                                    <span class="text-black bg-golden font-bold uppercase tracking-widest text-[10px] px-5 py-2 rounded-sm transform translate-y-4 group-hover:translate-y-0 transition-transform">Visit Project</span>
+                                </div>
+                            </a>
+                            <div class="p-6 flex-grow flex flex-col justify-between">
+                                <div>
+                                    <h3 class="text-lg font-bold text-golden tracking-tight mb-3">${client.name}</h3>
+                                    <p class="text-cream/60 text-xs leading-relaxed line-clamp-3 italic">"${client.review}"</p>
+                                </div>
+                                <div class="mt-4 pt-4 border-t border-golden/10">
+                                    <span class="text-[9px] uppercase tracking-widest text-golden/60 font-bold">Client Success Story</span>
+                                </div>
+                            </div>
+                        `;
+                        container.appendChild(card);
+                    });
+                })
+                .catch(error => {
+                    container.innerHTML = `
+                        <div class="col-span-full p-8 border border-golden/20 bg-golden/5 rounded-sm text-center">
+                            <p class="text-golden font-medium mb-2">Notice: Offline Preview Limitation</p>
+                            <p class="text-cream/50 text-xs">If you're viewing this locally, please use a development server (like VS Code Live Server) to see our client list. Alternatively, contact us for our full portfolio.</p>
+                        </div>
+                    `;
+                });
+        });
+    </script>
+</body>
+</html>

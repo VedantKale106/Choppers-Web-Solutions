@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choppers Web Solutions | Premium Web Design & Local SEO</title>
+    <meta name="description" content="Elevate your digital presence with Choppers Web Solutions. We build mobile-friendly websites and optimize Google Business Profiles for local growth in Junnar.">
+    <link rel="canonical" href="https://choppers.vercel.app/">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: { 
+                extend: { 
+                    colors: { black: '#0a0a0a', golden: '#d4af37', cream: '#fdfbf7' } 
+                } 
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .nav-link::after { content: ''; display: block; width: 0; height: 1px; background: #d4af37; transition: width .3s; }
+        .nav-link:hover::after { width: 100%; }
+        .hero-gradient {
+            background: radial-gradient(circle at center, rgba(212, 175, 55, 0.05) 0%, transparent 70%);
+        }
+    </style>
+</head>
+<body class="bg-black text-cream font-sans min-h-screen flex flex-col selection:bg-golden selection:text-black antialiased hero-gradient">
+
+    <header class="border-b border-golden/20 sticky top-0 bg-black/90 backdrop-blur-md z-40">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex flex-col md:flex-row justify-between items-center gap-6" aria-label="Main Navigation">
+            <a href="index.html" class="text-2xl font-bold text-golden tracking-tighter">
+                CHOPPERS<span class="text-cream/50 text-xs ml-1 tracking-widest uppercase font-light">Web Solutions</span>
+            </a>
+            <ul class="flex flex-wrap justify-center gap-6 md:gap-8 text-[11px] font-bold uppercase tracking-[0.2em]">
+                <li><a href="index.html" class="text-golden nav-link">Home</a></li>
+                <li><a href="about.html" class="hover:text-golden transition nav-link">About Us</a></li>
+                <li><a href="services.html" class="hover:text-golden transition nav-link">Services</a></li>
+                <li><a href="pricing.html" class="hover:text-golden transition nav-link">Pricing</a></li>
+                <li><a href="clients.html" class="hover:text-golden transition nav-link">Clients</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="flex-grow flex flex-col items-center justify-center text-center px-6 py-16 md:py-32">
+        <section class="max-w-4xl" aria-labelledby="hero-heading">
+            <h1 id="hero-heading" class="text-5xl sm:text-6xl md:text-8xl font-black mb-8 leading-tight tracking-tighter">
+                Elevate Your <span class="text-golden italic">Digital Presence</span>
+            </h1>
+            <p class="max-w-2xl mx-auto text-lg md:text-xl text-cream/70 mb-12 leading-relaxed">
+                We craft high-performance, mobile-first websites and optimize Google Business Profiles to help local brands in <span class="text-golden">Junnar</span> dominate their market.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-5 justify-center">
+                <a href="services.html" class="bg-golden text-black px-12 py-4 rounded-sm hover:bg-cream transition-all duration-300 font-bold uppercase tracking-widest text-[11px]">
+                    Our Services
+                </a>
+                <a href="pricing.html" class="border border-golden/50 text-golden px-12 py-4 rounded-sm hover:bg-golden hover:text-black transition-all duration-300 font-bold uppercase tracking-widest text-[11px]">
+                    View Plans
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-golden/10 bg-[#050505] py-10 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <p class="text-xs uppercase tracking-widest text-cream/40 mb-2">&copy; 2026 Choppers Web Solutions</p>
+            </div>
+            <address class="not-italic text-sm text-cream/60 text-center md:text-right">
+                <a href="mailto:chopper.webdev@gmail.com" class="hover:text-golden transition block mb-1">chopper.webdev@gmail.com</a>
+                <a href="tel:+918421204009" class="hover:text-golden transition">+91 84212 04009</a>
+            </address>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/918421204009" target="_blank" rel="noopener" aria-label="Chat with us" class="fixed bottom-6 right-6 bg-golden text-black p-4 rounded-full shadow-2xl hover:scale-110 active:scale-95 transition-all z-50">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.111-.352-.148-.974-.397-1.936-1.261-1.242-1.115-1.954-2.527-2.001-2.607-.046-.08-.475-.631-.475-1.203 0-.573.298-.857.404-.973.106-.116.23-.144.306-.144s.151-.004.218-.004c.067-.001.16-.028.25.191.09.219.306.745.334.803.028.057.046.124.014.195-.032.07-.048.114-.096.173-.046.059-.096.126-.139.176-.046.05-.094.103-.04.197.054.095.241.399.516.645.355.318.653.415.748.461.094.046.151.037.208-.028.057-.065.245-.286.311-.385.066-.099.131-.083.218-.051.087.032.551.259.645.306.094.046.156.07.179.11.023.04.023.226-.121.631z"/></svg>
+    </a>
+</body>
+</html>
