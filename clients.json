@@ -16,5 +16,11 @@
     "image": "samdivs.png",
     "url": "https://samdivschocolatebowl.vercel.app/",
     "review": "The mobile responsiveness of our new site is flawless. Great team to work with."
+  },
+  {
+    "name": "Hotel Aashiyana and Veg Restaurant",
+    "image": "aashiyana.png",
+    "url": "https://hotelaashiyana.vercel.app/",
+    "review": "The mobile responsiveness of our new site is flawless. Great team to work with."
   }
 ]
